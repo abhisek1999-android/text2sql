@@ -1,0 +1,19 @@
+
+# Setup Instructions
+-------------------------------------------------------------------------------------------------------
+For Windows Users:
+- Simply double-click the "try_me.bat" file.  
+- This will automatically:
+  - Create a virtual environment  
+  - Install all required libraries  
+  - Execute the script located at:  
+    "text2sql\main.py"
+--------------------------------------------------------------------------------------------------------
+For Non-Windows Users:
+- Manually create a virtual environment.  
+- Use the "pyproject.toml" file to install all required dependencies.  
+- Once setup is complete, run the following script:  
+  "text2sql\main.py"
+--------------------------------------------------------------------------------------------------------
+⚠️ **Important Note**  
+The `.env` file contains your "Groq API key". Handle this key with care :) .  

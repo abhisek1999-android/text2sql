@@ -1,0 +1,20 @@
+[project]
+name = "text2sqls"
+version = "0.1.0"
+description = "GEN AI project for generating SQL from user query."
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "langchain",
+    "langchain-core",
+    "python-dotenv",
+    "langchain-groq",
+    "backoff",
+    "pyperclip",
+    "langchain-community",
+    "openai"
+]
+
+[tool.setuptools.packages.find]
+include = ["text2sql*"]
